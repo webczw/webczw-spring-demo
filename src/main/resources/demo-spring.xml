@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans>
+    <bean id="userBean" class="com.webczw.spring.bean.User">
+        <property name="name" value="青花椒"/>
+        <property name="age" value="18"/>
+        <property name="address" ref="addrBean"/>
+    </bean>
+    <bean id="addrBean" class="com.webczw.spring.bean.Address">
+        <property name="city" value="上海"/>
+        <property name="street" value="青浦区"/>
+        <property name="zipCode" value="1000001"/>
+    </bean>
+</beans>
